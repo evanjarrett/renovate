@@ -10,6 +10,7 @@ export const PLATFORM_HOST_TYPES = [
   'gitlab',
   'local',
   'scm-manager',
+  'tangled',
 ] as const;
 
 export type PlatformId = (typeof PLATFORM_HOST_TYPES)[number];
@@ -22,8 +23,8 @@ export type PlatformId = (typeof PLATFORM_HOST_TYPES)[number];
  * datasource and a web UI layout.
  *
  * Every family is a `PlatformId`, but not every platform is a family:
- * `codecommit`, `gerrit`, `local` and `scm-manager` are never recognized from a
- * URL, so they have nothing to describe here.
+ * `codecommit`, `gerrit`, `local`, `scm-manager` and `tangled` are never
+ * recognized from a URL, so they have nothing to describe here.
  */
 const PLATFORM_FAMILY_IDS = [
   'azure',

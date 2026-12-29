@@ -31,10 +31,10 @@ If you are self hosting Renovate, use the latest release if possible.
 
 ## Renovate core features not supported on all platforms
 
-| Feature               | Platforms which lack feature                     |
-| --------------------- | ------------------------------------------------ |
-| Dependency Dashboard  | Bitbucket, Bitbucket Server, Gerrit, SCM-Manager |
-| The Mend Renovate app | Bitbucket Server, Forgejo, Gitea, SCM-Manager    |
+| Feature               | Platforms which lack feature                           |
+| --------------------- | ------------------------------------------------------ |
+| Dependency Dashboard  | Bitbucket, Bitbucket Server, Gerrit, SCM-Manager       |
+| The Mend Renovate app | Bitbucket Server, Forgejo, Gitea, SCM-Manager, Tangled |
 
 ## Major platform features not supported by Renovate
 

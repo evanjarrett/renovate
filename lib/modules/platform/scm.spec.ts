@@ -5,6 +5,7 @@ import type { CommitFilesConfig } from '../../util/git/types.ts';
 import { GerritScm } from './gerrit/scm.ts';
 import { GithubScm } from './github/scm.ts';
 import { scm, setPlatformScmApi } from './scm.ts';
+import { TangledScm } from './tangled/scm.ts';
 
 vi.unmock('./scm.ts'); //mocked from test/setup
 
@@ -42,6 +43,7 @@ describe('modules/platform/scm', () => {
   it.each([
     ['gerrit', GerritScm],
     ['github', GithubScm],
+    ['tangled', TangledScm],
   ] as const)(
     'commitAndPush uses prepareCommit of the %s implementation',
     async (platform, impl) => {

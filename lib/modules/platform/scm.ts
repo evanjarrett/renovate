@@ -5,6 +5,7 @@ import { DefaultGitScm } from './default-scm.ts';
 import { GerritScm } from './gerrit/scm.ts';
 import { GithubScm } from './github/scm.ts';
 import { LocalFs } from './local/scm.ts';
+import { TangledScm } from './tangled/scm.ts';
 import type { PlatformScm } from './types.ts';
 
 export const platformScmImpls = new Map<PlatformId, Constructor<PlatformScm>>();
@@ -19,6 +20,7 @@ platformScmImpls.set('github', GithubScm);
 platformScmImpls.set('gitlab', DefaultGitScm);
 platformScmImpls.set('local', LocalFs);
 platformScmImpls.set('scm-manager', DefaultGitScm);
+platformScmImpls.set('tangled', TangledScm);
 
 let _scm: PlatformScm | undefined;
 

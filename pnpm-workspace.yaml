@@ -7,6 +7,8 @@ updateNotifier: false
 shellEmulator: true
 
 allowBuilds:
+  # built from source, pinned to the commit
+  '@tangled-org/sdk@git+https://tangled.org/evan.jarrett.net/sdk-ts#d46b37e0fdc25cb7bbed1a652786402c996a7884': true
   core-js-pure: false
   esbuild: false
   protobufjs: false
